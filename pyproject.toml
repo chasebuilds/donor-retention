@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "donor-retention"
+version = "0.1.0"
+description = "Donor retention, lapsed donors and upgrade asks from a synthetic nonprofit gift history, modeled on common fundraising-effectiveness metrics: fiscal-year donor and dollar retention, gains and losses, LYBUNT and SYBUNT lists, RFM segments, recurring donor churn, cohorts and data-quality rules. Not financial, tax or legal advice."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "chasebuilds" }]
+keywords = ["nonprofit", "fundraising", "donor-retention", "lybunt", "sybunt", "rfm", "synthetic-data", "analytics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/chasebuilds/donor-retention"
+
+[project.scripts]
+donor-retention = "donor_retention.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

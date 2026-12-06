@@ -1,0 +1,46 @@
+rule,scope,donor_id,ref,date,detail
+DR001,gift,D97649,gifts.csv:3177,2022-09-23,"one-time gift on 2022-09-23, before the first gift date 2023-05-12"
+DR001,gift,D56426,gifts.csv:5627,2023-05-22,"one-time gift on 2023-05-22, before the first gift date 2023-05-29"
+DR001,gift,D89828,gifts.csv:6342,2023-09-07,"one-time gift on 2023-09-07, before the first gift date 2024-02-06"
+DR001,gift,D09609,gifts.csv:8688,2024-04-15,"one-time gift on 2024-04-15, before the first gift date 2024-05-06"
+DR001,gift,D99488,gifts.csv:14621,2025-10-22,"one-time gift on 2025-10-22, before the first gift date 2025-11-26"
+DR002,gift,D19188,gifts.csv:2289,2022-05-06,one-time gift of -$25 is not marked refund
+DR002,gift,D84359,gifts.csv:3318,2022-10-12,"one-time gift of -$1,000 is not marked refund"
+DR002,gift,D65788,gifts.csv:3562,2022-11-11,one-time gift of -$50 is not marked refund
+DR002,gift,D89198,gifts.csv:13162,2025-05-13,one-time gift of -$15 is not marked refund
+DR003,gift,D71724,gifts.csv:3108,2022-09-11,refund of $40 is more than the $30 left on G0003064
+DR003,gift,D35234,gifts.csv:4884,2023-03-22,refund_of G0000000 is not a gift id in gifts.csv
+DR003,gift,D42421,gifts.csv:13423,2025-06-12,G0005201 belongs to D61062
+DR003,gift,D45888,gifts.csv:17475,2026-05-10,refund_of is blank
+DR004,gift,D32904,gifts.csv:961,2021-12-01,gift id G0000952 is already on gifts.csv:953
+DR004,gift,D31445,gifts.csv:1263,2021-12-22,gift id G0001259 is already on gifts.csv:1261
+DR004,gift,D49928,gifts.csv:17931,2026-06-26,gift id G0017927 is already on gifts.csv:17930
+DR005,gift,D35107,gifts.csv:2577,2022-06-07,donor D35107 is not in donors.csv
+DR005,gift,D88376,gifts.csv:12907,2025-04-30,donor D88376 is not in donors.csv
+DR005,gift,D17780,gifts.csv:15178,2025-12-01,donor D17780 is not in donors.csv
+DR005,gift,D50936,gifts.csv:15882,2026-01-13,donor D50936 is not in donors.csv
+DR006,gift,D02636,gifts.csv:6302,2023-09-02,monthly gift of $500 between gifts of $50
+DR006,gift,D00759,gifts.csv:13219,2025-05-19,monthly gift of $200 between gifts of $20
+DR006,gift,D01212,gifts.csv:13266,2025-05-25,monthly gift of $150 between gifts of $15
+DR006,gift,D01071,gifts.csv:14046,2025-08-26,monthly gift of $100 between gifts of $10
+DR006,gift,D00545,gifts.csv:16202,2026-02-16,"monthly gift of $1,000 between gifts of $100"
+DR007,gift,D19329,gifts.csv:17976,2026-07-06,"dated 2026-07-06, after the as-of date 2026-06-30"
+DR007,gift,D64969,gifts.csv:17977,2026-07-28,"dated 2026-07-28, after the as-of date 2026-06-30"
+DR007,gift,D09680,gifts.csv:17978,2026-08-09,"dated 2026-08-09, after the as-of date 2026-06-30"
+DR008,gift,D05164,gifts.csv:5851,2023-06-22,one-time gift of $0
+DR008,gift,D64833,gifts.csv:13749,2025-07-19,one-time gift of $0
+DR008,gift,D54440,gifts.csv:17722,2026-06-05,one-time gift of $0
+DR008,gift,D95933,gifts.csv:17887,2026-06-22,one-time gift of $0
+DR009,gift,D46042,gifts.csv:13392,2025-06-08,"payments on P0009 reach $25,500, over the pledge of $25,000"
+DR009,gift,D08445,gifts.csv:16586,2026-03-17,"payments on P0018 reach $25,500, over the pledge of $25,000"
+DR009,gift,D32987,gifts.csv:16608,2026-03-19,"payments on P0002 reach $10,500, over the pledge of $10,000"
+DR010,gift,D25168,gifts.csv:529,2021-10-16,soft credit of $75 from D25168 to itself
+DR010,gift,D64646,gifts.csv:11683,2025-01-14,soft credit of $25 from D64646 to itself
+DR010,gift,D63940,gifts.csv:16415,2026-03-06,soft credit of $25 from D63940 to itself
+DR011,gift,D14497,gifts.csv:5446,2023-05-06,campaign FY24-YE is not in campaigns.csv
+DR011,gift,D95326,gifts.csv:6364,2023-09-10,campaign FY25-GIVE is not in campaigns.csv
+DR011,gift,D91245,gifts.csv:7269,2023-12-04,campaign SPRING24 is not in campaigns.csv
+DR011,gift,D79830,gifts.csv:9556,2024-07-07,campaign GALA is not in campaigns.csv
+DR012,donor,D60485,donors.csv:2809,,"household H73750 here, H57032 on donors.csv:2808"
+DR012,donor,D63302,donors.csv:2949,,"household H89914 here, H08343 on donors.csv:2948"
+DR012,donor,D82391,donors.csv:3857,,"household H68556 here, H78202 on donors.csv:3856"

@@ -1,0 +1,48 @@
+# donor-retention policy. Every number here is an ILLUSTRATIVE EXAMPLE for a made-up
+# organization, modeled on common fundraising-effectiveness definitions. It is not
+# financial, tax or legal advice. Set it with your own development staff.
+
+[policy]
+name = "Example donor retention policy"
+# The last day of data. Gifts after it are DR007. The fiscal year holding it is "this year"
+# for the LYBUNT and SYBUNT lists. Leave it out to use the latest gift date.
+as_of = "2026-06-30"
+
+[fiscal]
+# First month of the fiscal year, 1 to 12. A fiscal year is named by the calendar year it
+# ends in: with start_month = 7, FY2026 runs from 2025-07-01 to 2026-06-30.
+start_month = 7
+
+[lapse]
+# A donor who gave last fiscal year and not this one is lapsed (LYBUNT). SYBUNT donors gave
+# in one of the sybunt_years fiscal years before last year, but not last year or this year.
+sybunt_years = 4
+
+[donors]
+# Merge donors who share a household_id into one giving unit. Off by default.
+merge_households = false
+# A gift of at least this many cents is a major gift. A donor whose largest gift reaches it
+# gets a personal ask instead of a ladder ask.
+major_gift_cents = 1000000
+
+[recurring]
+# A monthly donor with this many calendar months or more missed since the latest monthly
+# gift, as of the as-of month, has stopped; fewer missed months is lagging.
+stopped_after_missed = 3
+
+[asks]
+# The ask ladder in cents, lowest first. Suggested ask: the next rung above the last gift,
+# unless that is more than cap_pct percent of the donor's largest gift; then renew at the
+# last gift.
+ladder_cents = [2500, 5000, 10000, 15000, 25000, 50000, 100000, 250000, 500000]
+cap_pct = 150
+
+[rfm]
+# Gifts in the last window_years fiscal years, this one included.
+window_years = 3
+# Scores 2, 3, 4 and 5. Recency: months since the last gift at most these.
+recency_max_months = [24, 12, 6, 3]
+# Frequency: at least this many gifts in the window.
+frequency_min = [2, 3, 5, 8]
+# Monetary: at least this many cents in the window.
+monetary_min_cents = [5000, 25000, 100000, 500000]

@@ -1,0 +1,88 @@
+donor-retention 0.1.0: Example donor retention policy
+All data is synthetic. Modeled on common fundraising-effectiveness metrics; not financial, tax or legal advice, and not a CRM.
+
+Data: FY2022, FY2023, FY2024, FY2025, FY2026 (fiscal years start in month 7), as of 2026-06-30. 4,730 donor records, 518 households, 3,994 donors with a counted gift.
+Gift rows: 17,977 (17,427 counted cash gifts); 0 input problems; 45 data-quality findings.
+
+What stands out:
+- In FY2026, 1,603 donors gave $612,575 in 4,273 gifts: an average gift of $143.36 and a median gift of $30.
+- Of the 1,498 donors who gave in FY2025, 805 gave again in FY2026: donor retention of 53.7%. In FY2026 those donors gave 72.4% of what all FY2025 donors gave in FY2025 (dollar retention), in 70.6% as many gifts (gift retention).
+- First-year donors renewed at 26.2% (676 donors), against 78.4% for repeat donors (690): the first renewal is where most donors are lost, so the second gift is worth the most attention.
+- From FY2025 to FY2026, 650 new and 148 reactivated donors came in and 693 lapsed, a net change of +105 donors. Gains (new, reactivated and upgraded) came to $355,914.99 and losses (downgraded and lapsed) to $252,339.14, so the gains covered the losses.
+- 693 donors gave in FY2025 but not yet in FY2026 (LYBUNT), $180,830 last year; the top 69 by amount gave 68% of it.
+- Another 1,698 donors gave in an earlier year but not since (SYBUNT), $316,747.50 in the last year each gave.
+- Of the 639 donors first acquired in FY2022, 24.9% gave again the next year and 19.7% gave in FY2026.
+- 213 monthly donors gave in FY2026; 27 of them made their last payment that year and have stopped (12.7% churn), and 38 monthly payments were missed along the way. 177 monthly donors are active and 9 have missed a recent payment.
+- 8 gifts of $10,000 or more made up 22.3% of FY2026 dollars and 0.2% of its gifts.
+- In-kind gifts ($29,640 in 60) and soft credits ($17,945 in 18) in FY2026 are shown separately and left out of donor counts and retention dollars.
+- 45 data-quality findings need a look; 25 of them left a row out of the numbers.
+
+Caveat: A lapsed donor is a relationship to renew, not a failure to chase. Thank before asking, and treat every suggested ask as a starting point for a person who knows the donor, not an instruction.
+
+Fiscal years (donors, dollars, gifts, average, median, gifts per donor):
+FY2022: 1,221, $312,997.50, 2,629, $119.06, $35, 2.15
+FY2023: 1,330, $302,022.50, 3,081, $98.03, $30, 2.32
+FY2024: 1,329, $387,535, 3,463, $111.91, $30, 2.61
+FY2025: 1,498, $508,999.15, 3,981, $127.86, $30, 2.66
+FY2026: 1,603, $612,575, 4,273, $143.36, $30, 2.67
+
+Retention (donors, dollars, gifts; first-year, repeat, reactivated):
+FY2022 to FY2023: 47.7%, 55.9%, 64.5%; first-year (new) 24.9%, earlier donor 72.9%
+FY2023 to FY2024: 48.3%, 73.8%, 68.2%; first-year (new) 25%, repeat 74.8%, reactivated 64.6%
+FY2024 to FY2025: 51.9%, 66.7%, 70.9%; first-year (new) 25.5%, repeat 74.9%, reactivated 66.3%
+FY2025 to FY2026: 53.7%, 72.4%, 70.6%; first-year (new) 26.2%, repeat 78.4%, reactivated 65.9%
+
+Gains and losses, FY2025 to FY2026:
+new             650 donors       $160,560
+reactivated     148 donors     $83,518.32
+upgraded        303 donors    $111,836.67
+same            167 donors             $0
+downgraded      335 donors    -$71,509.14
+lapsed          693 donors      -$180,830
+
+Cohorts (first-gift year, donors, share giving each year after):
+FY2022 639: 100%, 24.9%, 25.2%, 22.8%, 19.7%
+FY2023 699: 100%, 25%, 22.9%, 20.5%
+FY2024 604: 100%, 25.5%, 24.3%
+FY2025 676: 100%, 26.2%
+FY2026 650: 100%
+
+LYBUNT, first 20 of 693:
+   1. D46042 $26,250 last year, last gift 2025-06-08
+   2. D27822 $25,000 last year, last gift 2024-12-01
+   3. D55026 $3,225 last year, last gift 2025-05-06
+   4. D02264 $3,000 last year, last gift 2025-05-06
+   5. D62861 $3,000 last year, last gift 2025-04-29
+   6. D81905 $3,000 last year, last gift 2025-03-18
+   7. D29290 $2,500 last year, last gift 2024-12-09
+   8. D37677 $2,500 last year, last gift 2025-03-01
+   9. D63302 $2,500 last year, last gift 2025-05-06
+  10. D33774 $2,000 last year, last gift 2024-11-19
+  11. D47105 $1,875 last year, last gift 2025-05-06
+  12. D51237 $1,875 last year, last gift 2025-05-06
+  13. D00468 $1,500 last year, last gift 2025-06-10
+  14. D01921 $1,500 last year, last gift 2024-10-08
+  15. D17980 $1,500 last year, last gift 2025-04-10
+  16. D33507 $1,500 last year, last gift 2024-12-21
+  17. D35128 $1,500 last year, last gift 2025-02-26
+  18. D41591 $1,500 last year, last gift 2024-08-09
+  19. D60398 $1,500 last year, last gift 2025-02-28
+  20. D62075 $1,500 last year, last gift 2025-03-31
+
+Suggested asks: 11 personal ask, 1,462 upgrade, 602 renew; 221 monthly donors left to a monthly increase.
+
+RFM segments: 396 champions, 525 loyal, 264 recent one-gift, 468 promising, 200 at risk, 494 slipping, 91 lapsed loyal, 434 lapsed.
+
+Data-quality rules:
+DR001 gift    5  Gift before the donor's first gift date (kept, the earlier date counts as the first gift)
+DR002 gift    4  Negative amount not marked refund (row left out)
+DR003 gift    4  Refund without a matching original gift (row left out)
+DR004 gift    3  Duplicate gift id (row left out)
+DR005 gift    4  Gift to an unknown donor (row left out)
+DR006 gift    5  Recurring gift with an irregular amount (kept, check the amount)
+DR007 gift    3  Gift dated after the as-of date (row left out)
+DR008 gift    4  Zero amount (row left out)
+DR009 gift    3  Pledge payment over the pledge (kept, check the pledge)
+DR010 gift    3  Soft credit to self (row left out)
+DR011 gift    4  Unknown campaign (kept, shown as an unknown campaign)
+DR012 donor   3  Donor in two households (kept, donor not merged into any household)
