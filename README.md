@@ -195,7 +195,7 @@ count for each rule (45 in all), and the tests check those counts on several see
 
 ## Tests
 
-1,288 tests (the suite collects at least 700), ruff clean. An honest breakdown: about 374
+1,288 tests (the suite collects 1,288 when this was written), ruff clean. An honest breakdown: about 374
 are the same hygiene check repeated per file (em dash, line endings, emails, local paths,
 leftover words, wording, URLs, blobs, stdlib imports, typing), 263 are one consistency check
 repeated per demo finding, fiscal year, year pair, cohort, suggested ask or LYBUNT row, and 34
